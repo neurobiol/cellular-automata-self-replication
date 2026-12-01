@@ -1,0 +1,16 @@
+Darwinian-evolution assessment for the modulo-prime CA with noise probability 0.0001
+
+Criteria usually needed for Darwinian evolution:
+1. Variation: partly yes. Random cell replacements introduce variation/mutations.
+2. Heredity: partly yes. Because the CA replicates configurations at special times p^m,
+   some local changes can be propagated into later copies.
+3. Differential reproductive success/selection: no, not in this basic model. The update rule
+   is fixed and linear modulo p. It does not give some variants higher survival or reproduction
+   because of a fitness function, resource competition, death, or selection.
+4. Open-ended adaptive accumulation: no evidence from this basic noisy CA alone.
+
+Conclusion:
+Noise plus self-replication gives variation and some inheritance-like copying, but it does
+not by itself establish Darwinian evolution. To make it Darwinian, one would need to add an
+explicit selection mechanism, for example limited space/resources, death/removal, competition
+between patterns, and a fitness criterion that changes which patterns persist or replicate.

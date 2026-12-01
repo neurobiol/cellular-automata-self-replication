@@ -1,0 +1,16 @@
+problem,p,replication_power_m,time_checked_p_to_m,array_shape,exact_match_to_theory,fraction_equal_to_theory,interpretation
+5a required 1D left+self,2,6,64,"(84,)",True,1.0,replicates into original plus a right-shifted copy
+5a required 1D left+self,5,3,125,"(145,)",True,1.0,replicates into original plus a right-shifted copy
+5a required 1D left+self,11,2,121,"(141,)",True,1.0,replicates into original plus a right-shifted copy
+5b optional 1D radius1,2,6,64,"(160,)",True,1.0,"replicates into left-shifted, original, and right-shifted copies"
+5b optional 1D radius1,5,3,125,"(282,)",True,1.0,"replicates into left-shifted, original, and right-shifted copies"
+5b optional 1D radius1,11,2,121,"(274,)",True,1.0,"replicates into left-shifted, original, and right-shifted copies"
+6a optional 2D self+left+above,2,6,64,"(78, 78)",True,1.0,"replicates into original, right-shifted, and down-shifted copies"
+6a optional 2D self+left+above,5,3,125,"(139, 139)",True,1.0,"replicates into original, right-shifted, and down-shifted copies"
+6a optional 2D self+left+above,11,2,121,"(135, 135)",True,1.0,"replicates into original, right-shifted, and down-shifted copies"
+6b optional 2D von Neumann+self,2,6,64,"(152, 152)",True,1.0,replicates into center plus four von-Neumann-direction copies
+6b optional 2D von Neumann+self,5,3,125,"(274, 274)",True,1.0,replicates into center plus four von-Neumann-direction copies
+6b optional 2D von Neumann+self,11,2,121,"(266, 266)",True,1.0,replicates into center plus four von-Neumann-direction copies
+7 optional noisy 1D left+self,2,6,64,"(84,)",False,0.9761904761904762,noise changed 2 cells relative to exact noiseless replication
+7 optional noisy 1D left+self,5,3,125,"(145,)",False,0.7379310344827587,noise changed 38 cells relative to exact noiseless replication
+7 optional noisy 1D left+self,11,2,121,"(141,)",False,0.6595744680851063,noise changed 48 cells relative to exact noiseless replication
