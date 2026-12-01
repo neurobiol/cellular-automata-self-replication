@@ -14,15 +14,15 @@ Four deterministic update rules are investigated for $p=2,5,11$. A fifth set of 
 
 ### Exact replication in two dimensions
 
-![Initial pattern, modulo 5](modprime_ca_outputs/problem6b_2d_von_neumann_p5_initial.png)
+![Initial pattern, modulo 5](problem6b_2d_von_neumann_p5_initial.png)
 
-![Five translated copies at step 125, modulo 5](modprime_ca_outputs/problem6b_2d_von_neumann_p5_final_t125.png)
+![Five translated copies at step 125, modulo 5](problem6b_2d_von_neumann_p5_final_t125.png)
 
 The von Neumann rule including the central cell produces five copies of the initial pattern at step 125: the original at the center and four translated copies along the coordinate axes.
 
 ### One-dimensional dynamics with noise
 
-![Noisy one-dimensional cellular automaton, modulo 5](modprime_ca_outputs/problem7_noisy_1d_left_self_p5.png)
+![Noisy one-dimensional cellular automaton, modulo 5](problem7_noisy_1d_left_self_p5.png)
 
 Space–time diagram for the left-plus-self rule with $p=5$. After each deterministic update, each cell is independently selected for random replacement with probability $10^{-4}$. In this realization, 38 of 145 final cells differ from the noiseless theoretical target.
 
@@ -65,7 +65,7 @@ For the noisy 1D rule, a single seeded realization was performed for each prime:
 
 These are full-array agreement scores, including background cells, not replication probabilities. The noisy experiments are illustrative and do not establish a statistically supported dependence of robustness on the prime modulus. Noise and exact copying alone do not establish Darwinian evolution.
 
-Full results: [checks_summary.csv](modprime_ca_outputs/checks_summary.csv) and [Darwinian-evolution assessment](modprime_ca_outputs/darwinian_assessment.txt).
+Full results: [checks_summary.csv](checks_summary.csv) and [Darwinian-evolution assessment](darwinian_assessment.txt).
 
 ## Installation and execution
 
@@ -106,14 +106,13 @@ The script writes into `modprime_ca_outputs/` relative to the current working di
 ├── requirements.txt
 ├── DOCUMENTATION.md
 ├── modulo_prime_self_replication.py
-└── modprime_ca_outputs/
-    ├── checks_summary.csv
-    ├── darwinian_assessment.txt
-    ├── problem5a_*             # 1D left + self
-    ├── problem5b_*             # 1D radius 1
-    ├── problem6a_*             # 2D directional
-    ├── problem6b_*             # 2D von Neumann
-    └── problem7_*              # Noisy 1D runs
+├── checks_summary.csv
+├── darwinian_assessment.txt
+├── problem5a_*             # 1D left + self
+├── problem5b_*             # 1D radius 1
+├── problem6a_*             # 2D directional
+├── problem6b_*             # 2D von Neumann
+└── problem7_*              # Noisy 1D runs
 ```
 
 The archived output directory contains 62 files: 21 PNG figures, 39 numerical array CSV files, one summary CSV and one text assessment.
